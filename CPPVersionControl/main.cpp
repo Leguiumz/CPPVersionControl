@@ -1,6 +1,11 @@
 #include <iostream>
 
 
+void legu()
+{
+
+}
+
 void greet()
 {
 	// Print some text
