@@ -1,6 +1,11 @@
 #include <iostream>
 
 
+void lego()
+{
+
+}
+
 void greet()
 {
 	// Print some text
