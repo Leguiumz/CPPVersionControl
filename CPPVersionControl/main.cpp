@@ -1,9 +1,9 @@
 #include <iostream>
 
 
-void lego()
+void legu()
 {
-
+	// legu is the right one
 }
 
 void greet()
